@@ -1,0 +1,8 @@
+[
+  { "id": "comun", "name": { "es": "Común", "en": "Common" } },
+  { "id": "elfico", "name": { "es": "Élfico", "en": "Elvish" } },
+  { "id": "enano", "name": { "es": "Enano", "en": "Dwarvish" } },
+  { "id": "draconico", "name": { "es": "Dracónico", "en": "Draconic" } },
+  { "id": "celestial", "name": { "es": "Celestial", "en": "Celestial" } },
+  { "id": "orco", "name": { "es": "Orco", "en": "Orc" } }
+]

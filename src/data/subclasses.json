@@ -1,0 +1,272 @@
+[
+  {
+    "id": "berserker",
+    "classId": "barbarian",
+    "name": { "es": "Berserker", "en": "Berserker" },
+    "description": {
+      "es": "Un bárbaro que desata furia salvaje en combate.",
+      "en": "A barbarian who unleashes wild fury in battle."
+    }
+  },
+  {
+    "id": "totem-warrior",
+    "classId": "barbarian",
+    "name": { "es": "Guerrero Tótemico", "en": "Totem Warrior" },
+    "description": {
+      "es": "Busca guía y poder en espíritus animales ancestrales.",
+      "en": "Draws power from ancestral animal spirits."
+    }
+  },
+  {
+    "id": "valor",
+    "classId": "bard",
+    "name": { "es": "Valentía", "en": "College of Valor" },
+    "description": {
+      "es": "Bardo inspirado por las hazañas heroicas en combate.",
+      "en": "A bard inspired by heroic deeds in battle."
+    }
+  },
+  {
+    "id": "lore",
+    "classId": "bard",
+    "name": { "es": "Conocimiento", "en": "College of Lore" },
+    "description": {
+      "es": "Bardo que atesora secretos y magia de todos los ámbitos.",
+      "en": "A bard who collects secrets and magic from everywhere."
+    }
+  },
+  {
+    "id": "life",
+    "classId": "cleric",
+    "name": { "es": "Dominio de la Vida", "en": "Life Domain" },
+    "description": {
+      "es": "Clérigo dedicado a la sanación y la vitalidad.",
+      "en": "Cleric dedicated to healing and vitality."
+    }
+  },
+  {
+    "id": "light",
+    "classId": "cleric",
+    "name": { "es": "Dominio de la Luz", "en": "Light Domain" },
+    "description": {
+      "es": "Clérigo que invoca la luz y el fuego divinos.",
+      "en": "Cleric who invokes divine light and fire."
+    }
+  },
+  {
+    "id": "war",
+    "classId": "cleric",
+    "name": { "es": "Dominio de la Guerra", "en": "War Domain" },
+    "description": {
+      "es": "Clérigo consagrado al arte de la batalla.",
+      "en": "Cleric devoted to the art of battle."
+    }
+  },
+  {
+    "id": "champion",
+    "classId": "fighter",
+    "name": { "es": "Campeón", "en": "Champion" },
+    "description": {
+      "es": "Guerrero que perfecciona su poder físico al máximo.",
+      "en": "A fighter who hones physical prowess to perfection."
+    }
+  },
+  {
+    "id": "battle-master",
+    "classId": "fighter",
+    "name": { "es": "Maestro de Batalla", "en": "Battle Master" },
+    "description": {
+      "es": "Estratega marcial experto en maniobras de combate.",
+      "en": "A martial strategist, expert in combat maneuvers."
+    }
+  },
+  {
+    "id": "devotion",
+    "classId": "paladin",
+    "name": { "es": "Juramento de Devoción", "en": "Oath of Devotion" },
+    "description": {
+      "es": "Paladín devoto de la justicia y la rectitud.",
+      "en": "A paladin devoted to justice and righteousness."
+    }
+  },
+  {
+    "id": "ancients",
+    "classId": "paladin",
+    "name": { "es": "Juramento de los Antiguos", "en": "Oath of the Ancients" },
+    "description": {
+      "es": "Paladín que defiende la vida y la naturaleza.",
+      "en": "A paladin who defends life and nature."
+    }
+  },
+  {
+    "id": "vengeance",
+    "classId": "paladin",
+    "name": { "es": "Juramento de Venganza", "en": "Oath of Vengeance" },
+    "description": {
+      "es": "Paladín implacable contra los enemigos del bien.",
+      "en": "A relentless paladin against the enemies of good."
+    }
+  },
+  {
+    "id": "thief",
+    "classId": "rogue",
+    "name": { "es": "Ladrón", "en": "Thief" },
+    "description": {
+      "es": "Un pícaro especializado en sigilo y destreza manual.",
+      "en": "A rogue specialized in stealth and sleight of hand."
+    }
+  },
+  {
+    "id": "assassin",
+    "classId": "rogue",
+    "name": { "es": "Asesino", "en": "Assassin" },
+    "description": {
+      "es": "Pícaro letal experto en golpes mortales y disfraces.",
+      "en": "A lethal rogue, expert in deadly strikes and disguise."
+    }
+  },
+  {
+    "id": "arcane-trickster",
+    "classId": "rogue",
+    "name": { "es": "Tramposo Arcano", "en": "Arcane Trickster" },
+    "description": {
+      "es": "Un pícaro que combina magia y engaño.",
+      "en": "A rogue who combines magic and trickery."
+    }
+  },
+  {
+    "id": "draconic",
+    "classId": "sorcerer",
+    "name": { "es": "Linaje Dracónico", "en": "Draconic Bloodline" },
+    "description": {
+      "es": "Hechicero con sangre de dragón en sus venas.",
+      "en": "A sorcerer with dragon blood in their veins."
+    }
+  },
+  {
+    "id": "wild-magic",
+    "classId": "sorcerer",
+    "name": { "es": "Magia Salvaje", "en": "Wild Magic" },
+    "description": {
+      "es": "Hechicero con magia caótica e impredecible.",
+      "en": "A sorcerer with chaotic, unpredictable magic."
+    }
+  },
+  {
+    "id": "fiend",
+    "classId": "warlock",
+    "name": { "es": "Pacto con un Infernal", "en": "The Fiend" },
+    "description": {
+      "es": "Brujo que hizo un pacto con un demonio o diablo.",
+      "en": "Warlock who has a pact with a fiend."
+    }
+  },
+  {
+    "id": "fey",
+    "classId": "warlock",
+    "name": { "es": "Pacto con un Fey", "en": "The Archfey" },
+    "description": {
+      "es": "Brujo que pactó con un ser feérico.",
+      "en": "Warlock who made a pact with an archfey."
+    }
+  },
+  {
+    "id": "great-old-one",
+    "classId": "warlock",
+    "name": { "es": "Pacto con un Primigenio", "en": "The Great Old One" },
+    "description": {
+      "es": "Brujo que contactó con entidades antiguas y alienígenas.",
+      "en": "Warlock who has contacted ancient, alien entities."
+    }
+  },
+  {
+    "id": "evocation",
+    "classId": "wizard",
+    "name": { "es": "Escuela de Evocación", "en": "School of Evocation" },
+    "description": {
+      "es": "Mago especializado en magia destructiva.",
+      "en": "Wizard specialized in destructive magic."
+    }
+  },
+  {
+    "id": "illusion",
+    "classId": "wizard",
+    "name": { "es": "Escuela de Ilusión", "en": "School of Illusion" },
+    "description": {
+      "es": "Mago maestro del engaño y la manipulación de los sentidos.",
+      "en": "Wizard, master of deception and manipulation of senses."
+    }
+  },
+  {
+    "id": "abjuration",
+    "classId": "wizard",
+    "name": { "es": "Escuela de Abjuración", "en": "School of Abjuration" },
+    "description": {
+      "es": "Mago defensor y protector por medio de la magia.",
+      "en": "Wizard, defender and protector by means of magic."
+    }
+  },
+  {
+    "id": "necromancy",
+    "classId": "wizard",
+    "name": { "es": "Escuela de Nigromancia", "en": "School of Necromancy" },
+    "description": {
+      "es": "Mago que manipula la energía de la vida y la muerte.",
+      "en": "Wizard manipulating life and death energies."
+    }
+  },
+  {
+    "id": "moon",
+    "classId": "druid",
+    "name": { "es": "Círculo de la Luna", "en": "Circle of the Moon" },
+    "description": {
+      "es": "Druida que domina la transformación en bestias poderosas.",
+      "en": "Druid master of shapeshifting into powerful beasts."
+    }
+  },
+  {
+    "id": "land",
+    "classId": "druid",
+    "name": { "es": "Círculo de la Tierra", "en": "Circle of the Land" },
+    "description": {
+      "es": "Druida conectado con la energía de la tierra.",
+      "en": "Druid connected with the power of the land."
+    }
+  },
+  {
+    "id": "open-hand",
+    "classId": "monk",
+    "name": { "es": "Camino de la Mano Abierta", "en": "Way of the Open Hand" },
+    "description": {
+      "es": "Monje especializado en artes marciales y sanación.",
+      "en": "Monk specializing in martial arts and healing."
+    }
+  },
+  {
+    "id": "shadow",
+    "classId": "monk",
+    "name": { "es": "Camino de la Sombra", "en": "Way of Shadow" },
+    "description": {
+      "es": "Monje maestro en moverse y golpear desde las sombras.",
+      "en": "Monk, master of moving and striking from the shadows."
+    }
+  },
+  {
+    "id": "hunter",
+    "classId": "ranger",
+    "name": { "es": "Cazador", "en": "Hunter" },
+    "description": {
+      "es": "Explorador experto en derribar grandes amenazas.",
+      "en": "Ranger expert at defeating great threats."
+    }
+  },
+  {
+    "id": "beast-master",
+    "classId": "ranger",
+    "name": { "es": "Señor de las Bestias", "en": "Beast Master" },
+    "description": {
+      "es": "Explorador que hace lazos con una bestia compañera.",
+      "en": "Ranger who bonds with a beast companion."
+    }
+  }
+]

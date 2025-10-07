@@ -1,0 +1,142 @@
+[
+  {
+    "id": "aasimar",
+    "name": { "es": "Aasimar", "en": "Aasimar" },
+    "bonuses": { "cha": 2, "otro": 1 },
+    "traits": ["Luz sanadora", "Resistencia celestial", "Visión en la oscuridad"],
+    "size": "mediano",
+    "speed": 9,
+    "languages": ["común", "celestial"],
+    "description": {
+      "es": "Descendientes de seres celestiales, portadores de luz y bendición.",
+      "en": "Descendants of celestial beings, bearers of light and blessing."
+    },
+    "img": "/assets/especies/aasimar.png"
+  },
+  {
+    "id": "dragonborn",
+    "name": { "es": "Dracónido", "en": "Dragonborn" },
+    "bonuses": { "str": 2, "cha": 1 },
+    "traits": ["Aliento de dragón", "Resistencia dracónica"],
+    "size": "mediano",
+    "speed": 9,
+    "languages": ["común", "dracónico"],
+    "description": {
+      "es": "Orgullosos descendientes de dragones, conocidos por su poder y honor.",
+      "en": "Proud descendants of dragons, known for their power and honor."
+    },
+    "img": "/assets/especies/dragonborn.png"
+  },
+  {
+    "id": "elf",
+    "name": { "es": "Elfo", "en": "Elf" },
+    "bonuses": { "dex": 2, "otro": 1 },
+    "traits": ["Visión en la oscuridad", "Trance", "Sentidos agudos"],
+    "size": "mediano",
+    "speed": 9,
+    "languages": ["común", "élfico"],
+    "description": {
+      "es": "Gráciles, longevos y con afinidad natural por la magia y la naturaleza.",
+      "en": "Graceful, long-lived, with a natural affinity for magic and nature."
+    },
+    "img": "/assets/especies/elf.png"
+  },
+  {
+    "id": "dwarf",
+    "name": { "es": "Enano", "en": "Dwarf" },
+    "bonuses": { "con": 2, "otro": 1 },
+    "traits": ["Visión en la oscuridad", "Resistencia enana", "Entrenamiento en armas de combate"],
+    "size": "mediano",
+    "speed": 7,
+    "languages": ["común", "enano"],
+    "description": {
+      "es": "Fuertes y robustos, maestros artesanos y guerreros resistentes.",
+      "en": "Stout and sturdy, master craftsmen and resilient warriors."
+    },
+    "img": "/assets/especies/dwarf.png"
+  },
+  {
+    "id": "gnome",
+    "name": { "es": "Gnomo", "en": "Gnome" },
+    "bonuses": { "int": 2, "otro": 1 },
+    "traits": ["Visión en la oscuridad", "Astucia gnómica"],
+    "size": "pequeño",
+    "speed": 7,
+    "languages": ["común", "gnomo"],
+    "description": {
+      "es": "Pequeños, curiosos y con una inteligencia vivaz.",
+      "en": "Small, curious, and quick-witted."
+    },
+    "img": "/assets/especies/gnome.png"
+  },
+  {
+    "id": "goliath",
+    "name": { "es": "Goliat", "en": "Goliath" },
+    "bonuses": { "str": 2, "con": 1 },
+    "traits": ["Resistencia poderosa", "Fuerza titánica"],
+    "size": "mediano",
+    "speed": 9,
+    "languages": ["común", "gigante"],
+    "description": {
+      "es": "Altos y musculosos, resistentes como la piedra y forjados en la adversidad.",
+      "en": "Tall and muscular, tough as stone and forged by hardship."
+    },
+    "img": "/assets/especies/goliath.png"
+  },
+  {
+    "id": "human",
+    "name": { "es": "Humano", "en": "Human" },
+    "bonuses": { "str": 1, "dex": 1, "con": 1, "int": 1, "wis": 1, "cha": 1 },
+    "traits": ["Versatilidad humana"],
+    "size": "mediano",
+    "speed": 9,
+    "languages": ["común", "un idioma extra a elección"],
+    "description": {
+      "es": "Ambiciosos, adaptables e increíblemente versátiles.",
+      "en": "Ambitious, adaptable, and incredibly versatile."
+    },
+    "img": "/assets/especies/human.png"
+  },
+  {
+    "id": "halfling",
+    "name": { "es": "Mediano", "en": "Halfling" },
+    "bonuses": { "dex": 2, "otro": 1 },
+    "traits": ["Suertudo", "Valentía", "Sigiloso"],
+    "size": "pequeño",
+    "speed": 7,
+    "languages": ["común", "mediano"],
+    "description": {
+      "es": "Pequeños, ágiles y de corazón valiente, conocidos por su gran suerte.",
+      "en": "Small, nimble, and brave-hearted, known for their great luck."
+    },
+    "img": "/assets/especies/halfling.png"
+  },
+  {
+    "id": "orc",
+    "name": { "es": "Orco", "en": "Orc" },
+    "bonuses": { "str": 2, "con": 1 },
+    "traits": ["Furia salvaje", "Visión en la oscuridad", "Amenazador"],
+    "size": "mediano",
+    "speed": 9,
+    "languages": ["común", "orco"],
+    "description": {
+      "es": "Fieros y poderosos, con una conexión ancestral a la naturaleza salvaje.",
+      "en": "Fierce and powerful, with an ancestral bond to the wild."
+    },
+    "img": "/assets/especies/orc.png"
+  },
+  {
+    "id": "tiefling",
+    "name": { "es": "Tiflin", "en": "Tiefling" },
+    "bonuses": { "int": 1, "cha": 2 },
+    "traits": ["Herencia infernal", "Resistencia al fuego", "Visión en la oscuridad"],
+    "size": "mediano",
+    "speed": 9,
+    "languages": ["común", "infernal"],
+    "description": {
+      "es": "Marcados por su linaje infernal, poseen una voluntad y poder únicos.",
+      "en": "Marked by infernal heritage, possessing unique will and power."
+    },
+    "img": "/assets/especies/tiefling.png"
+  }
+]

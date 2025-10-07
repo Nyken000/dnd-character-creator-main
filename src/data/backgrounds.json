@@ -1,0 +1,27 @@
+[
+  {
+    "id": "acolyte",
+    "name": { "es": "Acólito", "en": "Acolyte" },
+    "skills": ["Religión", "Perspicacia"],
+    "languages": ["un idioma extra a elección"],
+    "equipment": ["Símbolo sagrado", "Libro de oraciones"],
+    "description": {
+      "es": "Has pasado tu vida al servicio de una fe o deidad, participando en rituales sagrados.",
+      "en": "You have spent your life serving a faith or deity, performing sacred rituals."
+    },
+    "img": "/assets/trasfondos/acolyte.png"
+  },
+  {
+    "id": "soldier",
+    "name": { "es": "Soldado", "en": "Soldier" },
+    "skills": ["Atletismo", "Intimidación"],
+    "languages": [],
+    "equipment": ["Insignia", "Juego de dados", "Uniforme"],
+    "description": {
+      "es": "Fuiste parte de un ejército o milicia, entrenado en combate y disciplina.",
+      "en": "You were part of an army or militia, trained in combat and discipline."
+    },
+    "img": "/assets/trasfondos/soldier.png"
+  }
+  
+]
